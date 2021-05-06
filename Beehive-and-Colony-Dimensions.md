@@ -1,7 +1,7 @@
 # Beehive and Colony Dimensions
 
-Bees | Internal Diameter Beehive | Internal Diameter Beehive | Height Honey Chamber
----- | ------------------------- | ------------------------- | --------------------
+Bees | Internal Diameter Beehive | Nest Height | Honey Chamber Height
+---- | ------------------------- | ----------- | --------------------
 Lambe Olhos | 100 | 50 | 50
 Mirim Droryana | 100 | 50 | 50 
 Mirim Guaçu | 100 | 50 | 50
