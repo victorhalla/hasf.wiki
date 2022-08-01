@@ -1,3 +1,1 @@
-# HASF v2
-
-*Read this in other languages: [English](README.md), [Portuguese Brazil](README.pt-br.md)
+*Read this in other languages: [English](Box-Sizes), [Portuguese Brazil](Box-Sizes.pt-br)
